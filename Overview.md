@@ -1,4 +1,3 @@
-# Overview
 Chunker is designed to be more efficient and resilient compared to traditional pre-generators. Traditional pre-generators often keep track of hundreds of thousands of chunks in memory, leading to significant issues in the event of a crash. Chunker's approach minimizes the amount of data tracked, reducing the impact of crashes and improving overall performance.
 
 It works best on Paper servers, where it utilizes asynchronous functionality for faster performance.
